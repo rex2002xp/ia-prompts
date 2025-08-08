@@ -1,77 +1,77 @@
-# Full-Stack Web Application Context
+# Contexto de Aplicación Web Full-Stack
 
-## 📋 Project Overview
-**Project Type**: Full-Stack Web Application  
-**Architecture**: [Monorepo, separate repos, serverless]  
-**Primary Purpose**: [E-commerce, SaaS, content management, etc.]  
-**Target Users**: [Customers, internal team, partners]  
-**Deployment**: [Production URL, staging environment]
+## 📋 Información General del Proyecto
+**Tipo de Proyecto**: Aplicación Web Full-Stack  
+**Arquitectura**: [Monorepo, repositorios separados, serverless]  
+**Propósito Principal**: [E-commerce, SaaS, gestión de contenido, etc.]  
+**Usuarios Objetivo**: [Clientes, equipo interno, socios]  
+**Despliegue**: [URL de producción, entorno de staging]
 
-## 🛠️ Tech Stack
+## 🛠️ Stack Tecnológico
 
 ### Frontend
 **Framework**: [React, Vue, Angular, NextJS]  
-**State Management**: [Redux, Zustand, Pinia, etc.]  
-**Styling**: [Tailwind CSS, Styled Components, etc.]  
-**Build Tool**: [Vite, Next.js, Webpack]
+**Gestión de Estado**: [Redux, Zustand, Pinia, etc.]  
+**Estilos**: [Tailwind CSS, Styled Components, etc.]  
+**Herramienta de Build**: [Vite, Next.js, Webpack]
 
 ### Backend
 **Runtime**: [Node.js, Python, Java, etc.]  
 **Framework**: [Express, FastAPI, Spring Boot, etc.]  
-**Database**: [PostgreSQL, MongoDB, MySQL]  
-**Authentication**: [JWT, OAuth, Auth0, etc.]
+**Base de Datos**: [PostgreSQL, MongoDB, MySQL]  
+**Autenticación**: [JWT, OAuth, Auth0, etc.]
 
-### Infrastructure
+### Infraestructura
 **Hosting**: [Vercel, AWS, Google Cloud, etc.]  
-**Database Hosting**: [AWS RDS, MongoDB Atlas, etc.]  
+**Hosting de Base de Datos**: [AWS RDS, MongoDB Atlas, etc.]  
 **CDN**: [Cloudflare, AWS CloudFront]  
-**File Storage**: [AWS S3, Cloudinary]
+**Almacenamiento de Archivos**: [AWS S3, Cloudinary]
 
-## 🏗️ Project Structure
+## 🏗️ Estructura del Proyecto
 
-### Monorepo Structure
+### Estructura Monorepo
 ```
 project-root/
 ├── apps/
-│   ├── frontend/           # Frontend application
-│   └── backend/            # Backend API
+│   ├── frontend/           # Aplicación frontend
+│   └── backend/            # API backend
 ├── packages/
-│   ├── shared/             # Shared utilities and types
-│   └── ui-components/      # Shared UI components
-├── docs/                   # Project documentation
-└── infrastructure/         # Deployment configs
+│   ├── shared/             # Utilidades y tipos compartidos
+│   └── ui-components/      # Componentes UI compartidos
+├── docs/                   # Documentación del proyecto
+└── infrastructure/         # Configuraciones de despliegue
 ```
 
-### Separate Repos Structure
+### Estructura de Repositorios Separados
 ```
-Frontend Repository: [URL]
-Backend Repository: [URL]
-Shared Libraries: [URL if applicable]
+Repositorio Frontend: [URL]
+Repositorio Backend: [URL]
+Librerías Compartidas: [URL si aplica]
 ```
 
-## 🔗 API & Data Flow
-**API Base URL**: [Backend API URL]  
-**Authentication Flow**: [Login process, token management]  
-**Data Format**: [JSON, GraphQL, etc.]  
-**Real-time**: [WebSockets, SSE, polling]
+## 🔗 API y Flujo de Datos
+**URL Base del API**: [URL del API backend]  
+**Flujo de Autenticación**: [Proceso de login, gestión de tokens]  
+**Formato de Datos**: [JSON, GraphQL, etc.]  
+**Tiempo Real**: [WebSockets, SSE, polling]
 
-### Key API Endpoints
-- `POST /auth/login` - User authentication
-- `GET /api/users/profile` - User profile data
-- `GET /api/[resource]` - Main resource endpoints
-- `POST /api/[resource]` - Resource creation
-- [Add key endpoints]
+### Endpoints Principales del API
+- `POST /auth/login` - Autenticación de usuario
+- `GET /api/users/profile` - Datos de perfil de usuario
+- `GET /api/[recurso]` - Endpoints principales de recursos
+- `POST /api/[recurso]` - Creación de recursos
+- [Agregar endpoints clave]
 
-## 🗄️ Database Design
-**Primary Database**: [PostgreSQL, MongoDB, etc.]  
-**Schema Design**: [Relational, document-based]  
-**Migration Strategy**: [Version control, deployment process]
+## 🗄️ Diseño de Base de Datos
+**Base de Datos Primaria**: [PostgreSQL, MongoDB, etc.]  
+**Diseño de Esquema**: [Relacional, basado en documentos]  
+**Estrategia de Migración**: [Control de versiones, proceso de despliegue]
 
-### Core Entities
-- **Users**: Authentication, profiles, permissions
-- **[MainEntity]**: Core business logic entity
-- **[Relations]**: Key relationships and constraints
-- [Add main entities and relationships]
+### Entidades Principales
+- **Usuarios**: Autenticación, perfiles, permisos
+- **[EntidadPrincipal]**: Entidad principal de lógica de negocio
+- **[Relaciones]**: Relaciones clave y restricciones
+- [Agregar entidades principales y relaciones]
 
 ### Database Schema
 ```sql
@@ -79,39 +79,39 @@ Shared Libraries: [URL if applicable]
 -- Users table, main entities, relationships
 ```
 
-## 🔐 Authentication & Security
-**Auth Provider**: [Custom JWT, Auth0, Firebase Auth]  
-**Session Management**: [Stateless JWT, server sessions]  
-**Role-Based Access**: [User roles, permissions]  
-**Security Headers**: [CORS, CSP, security middleware]
+## 🔐 Autenticación y Seguridad
+**Proveedor de Auth**: [JWT personalizado, Auth0, Firebase Auth]  
+**Gestión de Sesiones**: [JWT sin estado, sesiones de servidor]  
+**Acceso Basado en Roles**: [Roles de usuario, permisos]  
+**Headers de Seguridad**: [CORS, CSP, middleware de seguridad]
 
-### User Roles & Permissions
-- **Admin**: Full system access
-- **User**: Standard user permissions
-- **[CustomRole]**: Specific business role permissions
+### Roles de Usuario y Permisos
+- **Admin**: Acceso completo al sistema
+- **Usuario**: Permisos estándar de usuario
+- **[RolPersonalizado]**: Permisos específicos de rol de negocio
 
-## 🎨 Design System & UI/UX
-**Design Tool**: [Figma, Sketch]  
-**Component Library**: [Custom, Material-UI, etc.]  
-**Design System**: [Brand guidelines, component specs]  
-**Responsive Strategy**: [Mobile-first, breakpoints]
+## 🎨 Sistema de Diseño y UI/UX
+**Herramienta de Diseño**: [Figma, Sketch]  
+**Librería de Componentes**: [Personalizada, Material-UI, etc.]  
+**Sistema de Diseño**: [Guías de marca, especificaciones de componentes]  
+**Estrategia Responsiva**: [Mobile-first, breakpoints]
 
-### Key UI Components
-- Navigation and routing
-- Forms and validation
-- Data tables and lists
-- Modal and overlay patterns
-- Loading and error states
+### Componentes UI Principales
+- Navegación y enrutamiento
+- Formularios y validación
+- Tablas de datos y listas
+- Patrones de modales y overlays
+- Estados de carga y error
 
-## 🔧 Development Workflow
+## 🔧 Flujo de Desarrollo
 
-### Local Development
+### Desarrollo Local
 **Frontend**: `cd apps/frontend && npm run dev`  
 **Backend**: `cd apps/backend && npm run dev`  
-**Full Stack**: `npm run dev` (from root)  
-**Database**: [Local setup, Docker Compose]
+**Full Stack**: `npm run dev` (desde raíz)  
+**Base de Datos**: [Setup local, Docker Compose]
 
-### Environment Variables
+### Variables de Entorno
 ```env
 # Frontend
 NEXT_PUBLIC_API_URL=
@@ -122,7 +122,7 @@ DATABASE_URL=
 JWT_SECRET=
 API_PORT=
 
-# Shared
+# Compartidas
 NODE_ENV=
 ```
 
@@ -206,38 +206,38 @@ NODE_ENV=
 - [Technical Improvement]: [Refactoring, optimization]
 - [Infrastructure Update]: [Scaling, modernization]
 
-## 🔍 Performance Considerations
+## 🔍 Consideraciones de Performance
 
-### Frontend Performance
-**Bundle Size**: [Current size, optimization targets]  
-**Core Web Vitals**: [LCP, FID, CLS metrics]  
-**Caching Strategy**: [Browser cache, CDN]
+### Performance Frontend
+**Tamaño del Bundle**: [Tamaño actual, objetivos de optimización]  
+**Core Web Vitals**: [Métricas LCP, FID, CLS]  
+**Estrategia de Caching**: [Cache del navegador, CDN]
 
-### Backend Performance
-**Database Optimization**: [Indexing, query performance]  
-**API Response Times**: [Target times, bottlenecks]  
-**Scaling Strategy**: [Horizontal, vertical scaling]
+### Performance Backend
+**Optimización de Base de Datos**: [Indexación, performance de queries]  
+**Tiempos de Respuesta API**: [Tiempos objetivo, cuellos de botella]  
+**Estrategia de Escalado**: [Escalado horizontal, vertical]
 
-## 🤝 Team & Communication
+## 🤝 Equipo y Comunicación
 
-### Team Structure
-**Full-Stack Developers**: [Names, responsibilities]  
-**Frontend Specialists**: [UI/UX focus areas]  
-**Backend Specialists**: [API, database focus]  
-**DevOps/Infrastructure**: [Deployment, monitoring]
+### Estructura del Equipo
+**Desarrolladores Full-Stack**: [Nombres, responsabilidades]  
+**Especialistas Frontend**: [Áreas de enfoque UI/UX]  
+**Especialistas Backend**: [Enfoque API, base de datos]  
+**DevOps/Infraestructura**: [Despliegue, monitoreo]
 
-### Communication Channels
-**Daily Standups**: [Meeting schedule, format]  
-**Code Reviews**: [Review process, standards]  
-**Documentation**: [Wiki, shared docs location]
+### Canales de Comunicación
+**Daily Standups**: [Horario de reuniones, formato]  
+**Code Reviews**: [Proceso de revisión, estándares]  
+**Documentación**: [Wiki, ubicación de documentos compartidos]
 
-## 📖 Additional Resources
-- [Project Documentation]: [Confluence, Notion, etc.]
-- [Design System]: [Figma, style guide]
-- [API Documentation]: [Swagger, Postman collections]
-- [Team Playbooks]: [Development standards, processes]
+## 📖 Recursos Adicionales
+- [Documentación del Proyecto]: [Confluence, Notion, etc.]
+- [Sistema de Diseño]: [Figma, guía de estilos]
+- [Documentación de API]: [Swagger, colecciones Postman]
+- [Playbooks del Equipo]: [Estándares de desarrollo, procesos]
 
 ---
-**Last Updated**: 08/08/2025  
-**Project Version**: [Version number]  
-**Maintained by**: [Team/Person responsible]
+**Última Actualización**: 08/08/2025  
+**Versión del Proyecto**: [Número de versión]  
+**Mantenido por**: [Equipo/Persona responsable]

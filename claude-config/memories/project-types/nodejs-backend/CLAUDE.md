@@ -1,170 +1,170 @@
-# Node.js Backend Project Context
+# Contexto de Proyecto Node.js Backend
 
-## 📋 Project Overview
-**Project Type**: Node.js Backend API  
-**Primary Purpose**: [REST API, GraphQL, microservice, etc.]  
-**Architecture**: [Monolith, microservices, serverless]  
-**Environment**: [Development, staging, production URLs]
+## 📋 Información General del Proyecto
+**Tipo de Proyecto**: API Backend Node.js  
+**Propósito Principal**: [REST API, GraphQL, microservicio, etc.]  
+**Arquitectura**: [Monolito, microservicios, serverless]  
+**Entornos**: [URLs de desarrollo, staging, producción]
 
-## 🛠️ Tech Stack
-**Runtime**: Node.js [version]  
+## 🛠️ Stack Tecnológico
+**Runtime**: Node.js [versión]  
 **Framework**: [Express, Fastify, NestJS, Koa, etc.]  
-**Language**: [JavaScript, TypeScript]  
-**Package Manager**: [npm, yarn, pnpm]  
-**Database**: [PostgreSQL, MySQL, MongoDB, etc.]
+**Lenguaje**: [JavaScript, TypeScript]  
+**Gestor de Paquetes**: [npm, yarn, pnpm]  
+**Base de Datos**: [PostgreSQL, MySQL, MongoDB, etc.]
 
-### Key Dependencies
+### Dependencias Principales
 ```json
 {
-  "express": "version",
-  "cors": "version",
-  "helmet": "version",
-  // Add key dependencies here
+  "express": "versión",
+  "cors": "versión",
+  "helmet": "versión",
+  // Agregar dependencias clave aquí
 }
 ```
 
-## 🏗️ Project Structure
+## 🏗️ Estructura del Proyecto
 ```
 src/
-├── controllers/        # Route handlers and business logic
-├── models/            # Database models and schemas
-├── middleware/        # Custom middleware functions
-├── routes/            # API route definitions
-├── services/          # Business logic and external services
-├── utils/             # Utility functions and helpers
-├── config/            # Configuration files
-└── tests/             # Test files
+├── controllers/        # Controladores de rutas y lógica de negocio
+├── models/            # Modelos y esquemas de base de datos
+├── middleware/        # Funciones de middleware personalizadas
+├── routes/            # Definiciones de rutas API
+├── services/          # Lógica de negocio y servicios externos
+├── utils/             # Funciones utilitarias y helpers
+├── config/            # Archivos de configuración
+└── tests/             # Archivos de test
 ```
 
-## 🗄️ Database Configuration
-**Database Type**: [PostgreSQL, MySQL, MongoDB]  
+## 🗄️ Configuración de Base de Datos
+**Tipo de Base de Datos**: [PostgreSQL, MySQL, MongoDB]  
 **ORM/ODM**: [Sequelize, TypeORM, Mongoose, Prisma]  
-**Connection String**: [Environment variable name]  
-**Migration Strategy**: [Migration files, versioning]
+**Cadena de Conexión**: [Nombre de variable de entorno]  
+**Estrategia de Migración**: [Archivos de migración, versionado]
 
-### Key Tables/Collections
-- `users` - User management and authentication
-- `[entity]` - Description of main entities
-- [Add relevant database entities]
+### Tablas/Colecciones Principales
+- `users` - Gestión de usuarios y autenticación
+- `[entidad]` - Descripción de entidades principales
+- [Agregar entidades relevantes de base de datos]
 
 ### Database Schema
 ```sql
 -- Key table definitions or references to schema files
 ```
 
-## 🔐 Authentication & Authorization
-**Auth Strategy**: [JWT, OAuth 2.0, Passport, etc.]  
-**Token Storage**: [Headers, cookies, local storage]  
-**Role-Based Access**: [Admin, user, guest roles]  
-**Security Middleware**: [Helmet, CORS, rate limiting]
+## 🔐 Autenticación y Autorización
+**Estrategia de Auth**: [JWT, OAuth 2.0, Passport, etc.]  
+**Almacenamiento de Tokens**: [Headers, cookies, almacenamiento local]  
+**Acceso Basado en Roles**: [Roles de admin, usuario, invitado]  
+**Middleware de Seguridad**: [Helmet, CORS, rate limiting]
 
-### Auth Endpoints
-- `POST /auth/login` - User authentication
-- `POST /auth/register` - User registration
-- `POST /auth/refresh` - Token refresh
-- `GET /auth/profile` - Get user profile
+### Endpoints de Autenticación
+- `POST /auth/login` - Autenticación de usuario
+- `POST /auth/register` - Registro de usuario
+- `POST /auth/refresh` - Renovación de token
+- `GET /auth/profile` - Obtener perfil de usuario
 
-## 📡 API Documentation
-**Documentation Tool**: [Swagger/OpenAPI, Postman, etc.]  
-**Base URL**: [API base URL]  
-**API Version**: [v1, v2, versioning strategy]  
-**Documentation URL**: [Link to API docs]
+## 📡 Documentación de API
+**Herramienta de Documentación**: [Swagger/OpenAPI, Postman, etc.]  
+**URL Base**: [URL base del API]  
+**Versión de API**: [v1, v2, estrategia de versionado]  
+**URL de Documentación**: [Link a documentación API]
 
-### Core Endpoints
-- `GET /api/v1/endpoint` - Description
-- `POST /api/v1/endpoint` - Description
-- `PUT /api/v1/endpoint/:id` - Description
-- `DELETE /api/v1/endpoint/:id` - Description
+### Endpoints Principales
+- `GET /api/v1/endpoint` - Descripción
+- `POST /api/v1/endpoint` - Descripción
+- `PUT /api/v1/endpoint/:id` - Descripción
+- `DELETE /api/v1/endpoint/:id` - Descripción
 
-## 🔧 Development Workflow
-**Development Server**: `npm run dev` or `yarn dev`  
-**Build Command**: `npm run build` or `yarn build`  
-**Test Command**: `npm test` or `yarn test`  
-**Lint Command**: `npm run lint` or `yarn lint`
+## 🔧 Flujo de Desarrollo
+**Servidor de Desarrollo**: `npm run dev` o `yarn dev`  
+**Comando de Build**: `npm run build` o `yarn build`  
+**Comando de Test**: `npm test` o `yarn test`  
+**Comando de Lint**: `npm run lint` o `yarn lint`
 
-### Environment Variables
+### Variables de Entorno
 ```env
 NODE_ENV=development
 PORT=3000
 DATABASE_URL=
 JWT_SECRET=
-# Add required environment variables
+# Agregar variables de entorno requeridas
 ```
 
-## 🧪 Testing Strategy
-**Unit Testing**: [Jest, Mocha, etc.]  
-**Integration Testing**: [Supertest, test database]  
-**E2E Testing**: [Postman collections, automated tests]  
-**Coverage Target**: [Percentage or specific areas]
+## 🧪 Estrategia de Testing
+**Testing Unitario**: [Jest, Mocha, etc.]  
+**Testing de Integración**: [Supertest, base de datos de pruebas]  
+**Testing E2E**: [Colecciones Postman, pruebas automatizadas]  
+**Objetivo de Cobertura**: [Porcentaje o áreas específicas]
 
-### Test Database
-**Test DB Setup**: [Separate test database, in-memory, Docker]  
-**Test Data**: [Fixtures, factories, seed data]  
-**Cleanup Strategy**: [After each test, test suites]
+### Base de Datos de Pruebas
+**Setup de BD de Test**: [BD de pruebas separada, en memoria, Docker]  
+**Datos de Prueba**: [Fixtures, factories, datos semilla]  
+**Estrategia de Limpieza**: [Después de cada test, suites de test]
 
-## 🚀 Deployment & Infrastructure
-**Hosting Platform**: [AWS, Google Cloud, Heroku, Digital Ocean]  
-**Containerization**: [Docker, Docker Compose]  
-**CI/CD Pipeline**: [GitHub Actions, Jenkins, etc.]  
-**Environment Management**: [Staging, production configs]
+## 🚀 Despliegue e Infraestructura
+**Plataforma de Hosting**: [AWS, Google Cloud, Heroku, Digital Ocean]  
+**Containerización**: [Docker, Docker Compose]  
+**Pipeline CI/CD**: [GitHub Actions, Jenkins, etc.]  
+**Gestión de Entornos**: [Configuraciones de staging, producción]
 
 ### Docker Configuration
 ```dockerfile
 # Reference to Dockerfile or key configurations
 ```
 
-## 📊 Monitoring & Logging
-**Logging Library**: [Winston, Pino, Morgan]  
-**Log Levels**: [error, warn, info, debug]  
-**Monitoring Tools**: [New Relic, DataDog, etc.]  
-**Health Checks**: [/health endpoint, status monitoring]
+## 📊 Monitoreo y Logging
+**Librería de Logging**: [Winston, Pino, Morgan]  
+**Niveles de Log**: [error, warn, info, debug]  
+**Herramientas de Monitoreo**: [New Relic, DataDog, etc.]  
+**Health Checks**: [endpoint /health, monitoreo de estado]
 
-### Error Handling
-**Error Middleware**: [Global error handler implementation]  
-**Error Codes**: [Standardized error response format]  
-**Alerting**: [Error notification strategy]
+### Manejo de Errores
+**Middleware de Errores**: [Implementación de manejador global de errores]  
+**Códigos de Error**: [Formato estandarizado de respuesta de errores]  
+**Alertas**: [Estrategia de notificación de errores]
 
-## 🔄 External Integrations
-**Payment Processing**: [Stripe, PayPal, etc.]  
-**Email Service**: [SendGrid, SES, Nodemailer]  
-**File Storage**: [AWS S3, Cloudinary, local storage]  
-**Third-party APIs**: [List and purpose]
+## 🔄 Integraciones Externas
+**Procesamiento de Pagos**: [Stripe, PayPal, etc.]  
+**Servicio de Email**: [SendGrid, SES, Nodemailer]  
+**Almacenamiento de Archivos**: [AWS S3, Cloudinary, almacenamiento local]  
+**APIs de Terceros**: [Lista y propósito]
 
-### API Keys & Secrets
+### API Keys y Secrets
 ```env
 STRIPE_SECRET_KEY=
 EMAIL_SERVICE_API_KEY=
-# List required API keys (values in environment)
+# Listar API keys requeridas (valores en variables de entorno)
 ```
 
-## 🎯 Key Features
-- [Feature 1]: Description and implementation status
-- [Feature 2]: Description and API endpoints
-- [Feature 3]: Description and dependencies
+## 🎯 Características Principales
+- [Característica 1]: Descripción y estado de implementación
+- [Característica 2]: Descripción y endpoints de API
+- [Característica 3]: Descripción y dependencias
 
-## ⚠️ Known Issues & Technical Debt
-- [Issue 1]: Description and impact
-- [Performance bottleneck]: Description and mitigation
-- [Technical debt items]: Priority and timeline
+## ⚠️ Problemas Conocidos y Deuda Técnica
+- [Problema 1]: Descripción e impacto
+- [Cuello de botella de performance]: Descripción y mitigación
+- [Elementos de deuda técnica]: Prioridad y cronograma
 
-## 🔍 Performance Considerations
-**Database Optimization**: [Indexing, query optimization]  
-**Caching Strategy**: [Redis, in-memory, CDN]  
-**Rate Limiting**: [Requests per minute, endpoint-specific]  
-**Connection Pooling**: [Database connections, optimization]
+## 🔍 Consideraciones de Performance
+**Optimización de Base de Datos**: [Índices, optimización de queries]  
+**Estrategia de Caching**: [Redis, en memoria, CDN]  
+**Rate Limiting**: [Requests por minuto, específico por endpoint]  
+**Connection Pooling**: [Conexiones de base de datos, optimización]
 
-## 📖 Additional Resources
-- [API documentation]
-- [Database schema diagrams]
-- [Team documentation]
-- [Related repositories]
+## 📖 Recursos Adicionales
+- [Documentación de API]
+- [Diagramas de esquema de base de datos]
+- [Documentación del equipo]
+- [Repositorios relacionados]
 
-## 🤝 Team Context
-**Backend Team**: [Team members, responsibilities]  
-**Frontend Integration**: [API contracts, data formats]  
-**DevOps Team**: [Deployment, infrastructure support]  
-**Database Team**: [Schema changes, optimization]
+## 🤝 Contexto del Equipo
+**Equipo Backend**: [Miembros del equipo, responsabilidades]  
+**Integración Frontend**: [Contratos API, formatos de datos]  
+**Equipo DevOps**: [Despliegue, soporte de infraestructura]  
+**Equipo de Base de Datos**: [Cambios de esquema, optimización]
 
 ---
-**Last Updated**: 08/08/2025  
-**Maintained by**: [Team/Person responsible]
+**Última Actualización**: 08/08/2025  
+**Mantenido por**: [Equipo/Persona responsable]

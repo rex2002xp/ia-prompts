@@ -1,86 +1,86 @@
-# Python Machine Learning Project Context
+# Contexto de Proyecto Python Machine Learning
 
-## 📋 Project Overview
-**Project Type**: Machine Learning / Data Science Project  
-**Primary Purpose**: [Model development, data analysis, prediction system, etc.]  
-**Business Objective**: [Business problem being solved]  
-**Stakeholders**: [Data team, product team, business users]  
-**Project Stage**: [Research, development, production, maintenance]
+## 📋 Información General del Proyecto
+**Tipo de Proyecto**: Proyecto de Machine Learning / Data Science  
+**Propósito Principal**: [Desarrollo de modelos, análisis de datos, sistema de predicción, etc.]  
+**Objetivo de Negocio**: [Problema de negocio que se resuelve]  
+**Stakeholders**: [Equipo de datos, equipo de producto, usuarios de negocio]  
+**Etapa del Proyecto**: [Investigación, desarrollo, producción, mantenimiento]
 
-## 🛠️ Tech Stack
-**Python Version**: [3.8+, 3.9, 3.10, etc.]  
-**ML Framework**: [Scikit-learn, TensorFlow, PyTorch, etc.]  
-**Data Processing**: [Pandas, NumPy, Polars, Dask]  
-**Visualization**: [Matplotlib, Seaborn, Plotly, Streamlit]  
-**Environment**: [Conda, Poetry, pip, virtual environments]
+## 🛠️ Stack Tecnológico
+**Versión de Python**: [3.8+, 3.9, 3.10, etc.]  
+**Framework ML**: [Scikit-learn, TensorFlow, PyTorch, etc.]  
+**Procesamiento de Datos**: [Pandas, NumPy, Polars, Dask]  
+**Visualización**: [Matplotlib, Seaborn, Plotly, Streamlit]  
+**Entorno**: [Conda, Poetry, pip, entornos virtuales]
 
-### Key Dependencies
+### Dependencias Principales
 ```python
-# requirements.txt or pyproject.toml key packages
-pandas==version
-numpy==version
-scikit-learn==version
-matplotlib==version
-jupyter==version
-# Add key ML/data dependencies
+# requirements.txt o pyproject.toml - paquetes clave
+pandas==versión
+numpy==versión
+scikit-learn==versión
+matplotlib==versión
+jupyter==versión
+# Agregar dependencias clave de ML/datos
 ```
 
-## 🏗️ Project Structure
+## 🏗️ Estructura del Proyecto
 ```
 project-root/
 ├── data/
-│   ├── raw/                # Original, immutable data
-│   ├── processed/          # Cleaned, transformed data
-│   └── external/           # Third-party data sources
+│   ├── raw/                # Datos originales, inmutables
+│   ├── processed/          # Datos limpiados, transformados
+│   └── external/           # Fuentes de datos de terceros
 ├── notebooks/
-│   ├── exploratory/        # EDA and initial analysis
-│   ├── modeling/           # Model development notebooks
-│   └── reports/            # Final analysis and reports
+│   ├── exploratory/        # EDA y análisis inicial
+│   ├── modeling/           # Notebooks de desarrollo de modelos
+│   └── reports/            # Análisis final y reportes
 ├── src/
-│   ├── data/              # Data loading and processing
+│   ├── data/              # Carga y procesamiento de datos
 │   ├── features/          # Feature engineering
-│   ├── models/            # Model training and evaluation
-│   └── visualization/      # Plotting and visualization
-├── models/                # Trained model artifacts
-├── reports/               # Generated analysis reports
-└── tests/                 # Unit tests for code modules
+│   ├── models/            # Entrenamiento y evaluación de modelos
+│   └── visualization/      # Gráficos y visualización
+├── models/                # Artefactos de modelos entrenados
+├── reports/               # Reportes de análisis generados
+└── tests/                 # Tests unitarios para módulos de código
 ```
 
-## 📊 Data Sources & Pipeline
-**Primary Data Source**: [Database, API, files, etc.]  
-**Data Volume**: [Size, number of records, update frequency]  
-**Data Format**: [CSV, JSON, Parquet, database tables]  
-**Data Quality**: [Completeness, accuracy, consistency issues]
+## 📊 Fuentes de Datos y Pipeline
+**Fuente Principal de Datos**: [Base de datos, API, archivos, etc.]  
+**Volumen de Datos**: [Tamaño, número de registros, frecuencia de actualización]  
+**Formato de Datos**: [CSV, JSON, Parquet, tablas de base de datos]  
+**Calidad de Datos**: [Completitud, precisión, problemas de consistencia]
 
-### Data Pipeline
-1. **Data Ingestion**: [How data is collected/loaded]
-2. **Data Cleaning**: [Missing values, outliers, validation]
-3. **Feature Engineering**: [Transformations, new features]
-4. **Data Splitting**: [Train/validation/test strategy]
+### Pipeline de Datos
+1. **Ingesta de Datos**: [Cómo se recolectan/cargan los datos]
+2. **Limpieza de Datos**: [Valores faltantes, outliers, validación]
+3. **Feature Engineering**: [Transformaciones, nuevas características]
+4. **División de Datos**: [Estrategia de train/validación/test]
 
-### Key Datasets
-- `raw_data.csv`: [Description, source, update frequency]
-- `processed_features.parquet`: [Engineered features]
-- `training_set.csv`: [Final training data]
-- [Add relevant datasets]
+### Datasets Principales
+- `raw_data.csv`: [Descripción, fuente, frecuencia de actualización]
+- `processed_features.parquet`: [Características procesadas]
+- `training_set.csv`: [Datos finales de entrenamiento]
+- [Agregar datasets relevantes]
 
-## 🎯 Machine Learning Problem
-**Problem Type**: [Classification, regression, clustering, etc.]  
-**Target Variable**: [What you're predicting/analyzing]  
-**Success Metrics**: [Accuracy, F1, RMSE, business metrics]  
-**Baseline Performance**: [Current system, simple model results]
+## 🎯 Problema de Machine Learning
+**Tipo de Problema**: [Clasificación, regresión, clustering, etc.]  
+**Variable Objetivo**: [Qué se está prediciendo/analizando]  
+**Métricas de Éxito**: [Accuracy, F1, RMSE, métricas de negocio]  
+**Performance de Línea Base**: [Sistema actual, resultados de modelo simple]
 
-### Features
-**Input Features**: [List key features used in models]  
-**Feature Types**: [Numerical, categorical, text, images]  
-**Feature Engineering**: [Scaling, encoding, transformations]  
-**Feature Selection**: [Methods used, selected features]
+### Características
+**Features de Entrada**: [Lista de características clave usadas en modelos]  
+**Tipos de Features**: [Numéricas, categóricas, texto, imágenes]  
+**Feature Engineering**: [Escalado, codificación, transformaciones]  
+**Selección de Features**: [Métodos usados, features seleccionadas]
 
-### Model Performance
-**Current Best Model**: [Algorithm, performance metrics]  
-**Model Comparison**: [Different algorithms tested]  
-**Cross-Validation**: [Strategy, results]  
-**Hyperparameter Tuning**: [Grid search, random search, etc.]
+### Performance del Modelo
+**Mejor Modelo Actual**: [Algoritmo, métricas de performance]  
+**Comparación de Modelos**: [Diferentes algoritmos probados]  
+**Validación Cruzada**: [Estrategia, resultados]  
+**Ajuste de Hiperparámetros**: [Grid search, random search, etc.]
 
 ## 🧪 Experimentation & Development
 **Experiment Tracking**: [MLflow, Weights & Biases, TensorBoard]  
@@ -200,13 +200,13 @@ jupyter lab  # Start development environment
 **Similar Projects**: [Internal references, case studies]  
 **External Resources**: [APIs, datasets, tools]
 
-### Learning Resources
-- [Relevant courses, tutorials]
-- [Domain-specific knowledge bases]
-- [Technical documentation]
-- [Industry best practices]
+### Recursos de Aprendizaje
+- [Cursos relevantes, tutoriales]
+- [Bases de conocimiento específicas del dominio]
+- [Documentación técnica]
+- [Mejores prácticas de la industria]
 
 ---
-**Last Updated**: 08/08/2025  
-**Project Version**: [Version number]  
-**Maintained by**: [Data team, project lead]
+**Última Actualización**: 08/08/2025  
+**Versión del Proyecto**: [Número de versión]  
+**Mantenido por**: [Equipo de datos, líder del proyecto]
