@@ -1,115 +1,115 @@
-# React Frontend Project Context
+# Contexto de Proyecto React Frontend
 
-## 📋 Project Overview
-**Project Type**: React Frontend Application  
-**Primary Purpose**: [Describe main purpose - SPA, dashboard, marketing site, etc.]  
-**Target Users**: [End users, internal team, customers, etc.]  
-**Deployment Environment**: [Production URL, staging environment]
+## 📋 Información General del Proyecto
+**Tipo de Proyecto**: Aplicación React Frontend  
+**Propósito Principal**: [Describe el propósito principal - SPA, dashboard, sitio marketing, etc.]  
+**Usuarios Objetivo**: [Usuarios finales, equipo interno, clientes, etc.]  
+**Entorno de Despliegue**: [URL de producción, entorno de staging]
 
-## 🛠️ Tech Stack
-**Frontend Framework**: React [version]  
-**State Management**: [Context API, Redux, Zustand, etc.]  
-**Styling**: [CSS Modules, Styled Components, Tailwind, etc.]  
-**Build Tool**: [Vite, Create React App, custom Webpack]  
-**Package Manager**: [npm, yarn, pnpm]
+## 🛠️ Stack Tecnológico
+**Framework Frontend**: React [versión]  
+**Gestión de Estado**: [Context API, Redux, Zustand, etc.]  
+**Estilos**: [CSS Modules, Styled Components, Tailwind, etc.]  
+**Herramienta de Build**: [Vite, Create React App, Webpack personalizado]  
+**Gestor de Paquetes**: [npm, yarn, pnpm]
 
-### Key Dependencies
+### Dependencias Principales
 ```json
 {
-  "react": "version",
-  "react-dom": "version",
-  // Add key dependencies here
+  "react": "versión",
+  "react-dom": "versión",
+  // Agregar dependencias clave aquí
 }
 ```
 
-## 🏗️ Project Structure
+## 🏗️ Estructura del Proyecto
 ```
 src/
-├── components/          # Reusable UI components
-├── pages/              # Page-level components
-├── hooks/              # Custom React hooks
-├── context/            # React Context providers
-├── utils/              # Utility functions
-├── services/           # API calls and external services
-├── assets/             # Images, icons, static files
-└── styles/             # Global styles, themes
+├── components/          # Componentes UI reutilizables
+├── pages/              # Componentes a nivel de página
+├── hooks/              # Hooks personalizados de React
+├── context/            # Proveedores de React Context
+├── utils/              # Funciones utilitarias
+├── services/           # Llamadas API y servicios externos
+├── assets/             # Imágenes, íconos, archivos estáticos
+└── styles/             # Estilos globales, temas
 ```
 
-## 🔗 API Integration
-**Backend URL**: [API base URL]  
-**Authentication**: [JWT, OAuth, session-based]  
-**API Documentation**: [Link to API docs or Swagger]
+## 🔗 Integración con API
+**URL Backend**: [URL base del API]  
+**Autenticación**: [JWT, OAuth, basada en sesiones]  
+**Documentación API**: [Link a documentación API o Swagger]
 
-### Key Endpoints
-- `GET /api/endpoint` - Description
-- `POST /api/endpoint` - Description
-- [Add relevant endpoints]
+### Endpoints Principales
+- `GET /api/endpoint` - Descripción
+- `POST /api/endpoint` - Descripción
+- [Agregar endpoints relevantes]
 
-## 🎨 Design System
-**Design Tool**: [Figma, Sketch, Adobe XD]  
-**Component Library**: [Custom, Material-UI, Ant Design, etc.]  
-**Branding**: [Brand colors, typography, guidelines]
+## 🎨 Sistema de Diseño
+**Herramienta de Diseño**: [Figma, Sketch, Adobe XD]  
+**Librería de Componentes**: [Personalizada, Material-UI, Ant Design, etc.]  
+**Branding**: [Colores de marca, tipografía, guías]
 
-### Key UI Patterns
-- [Navigation pattern]
-- [Form patterns]
-- [Data display patterns]
-- [Loading/error states]
+### Patrones UI Principales
+- [Patrón de navegación]
+- [Patrones de formularios]
+- [Patrones de visualización de datos]
+- [Estados de carga/error]
 
-## 🔧 Development Workflow
-**Development Server**: `npm run dev` or `yarn dev`  
-**Build Command**: `npm run build` or `yarn build`  
-**Test Command**: `npm test` or `yarn test`  
-**Lint Command**: `npm run lint` or `yarn lint`
+## 🔧 Flujo de Desarrollo
+**Servidor de Desarrollo**: `npm run dev` o `yarn dev`  
+**Comando de Build**: `npm run build` o `yarn build`  
+**Comando de Test**: `npm test` o `yarn test`  
+**Comando de Lint**: `npm run lint` o `yarn lint`
 
-### Environment Variables
+### Variables de Entorno
 ```env
 REACT_APP_API_URL=
 REACT_APP_ENV=
-# Add required environment variables
+# Agregar variables de entorno requeridas
 ```
 
-## 📱 Responsive Design
-**Breakpoints**: [Mobile-first, desktop breakpoints]  
-**Target Devices**: [Mobile, tablet, desktop requirements]  
-**Browser Support**: [IE11+, modern browsers, etc.]
+## 📱 Diseño Responsivo
+**Breakpoints**: [Mobile-first, breakpoints de escritorio]  
+**Dispositivos Objetivo**: [Requisitos para móvil, tablet, escritorio]  
+**Soporte de Navegadores**: [IE11+, navegadores modernos, etc.]
 
-## 🧪 Testing Strategy
-**Unit Testing**: [Jest, React Testing Library]  
-**E2E Testing**: [Cypress, Playwright]  
-**Coverage Target**: [Percentage or specific areas]
+## 🧪 Estrategia de Testing
+**Testing Unitario**: [Jest, React Testing Library]  
+**Testing E2E**: [Cypress, Playwright]  
+**Objetivo de Cobertura**: [Porcentaje o áreas específicas]
 
-## 🚀 Deployment
-**Hosting Platform**: [Vercel, Netlify, AWS S3, etc.]  
-**CI/CD**: [GitHub Actions, deployment pipeline]  
-**Environment**: [staging, production URLs]
+## 🚀 Despliegue
+**Plataforma de Hosting**: [Vercel, Netlify, AWS S3, etc.]  
+**CI/CD**: [GitHub Actions, pipeline de despliegue]  
+**Entornos**: [URLs de staging y producción]
 
-## 🎯 Key Features
-- [Feature 1]: Description and current status
-- [Feature 2]: Description and current status
-- [Feature 3]: Description and current status
+## 🎯 Características Principales
+- [Característica 1]: Descripción y estado actual
+- [Característica 2]: Descripción y estado actual
+- [Característica 3]: Descripción y estado actual
 
-## ⚠️ Known Issues & Limitations
-- [Issue 1]: Description and workaround
-- [Issue 2]: Description and priority
-- [Technical debt items]
+## ⚠️ Problemas Conocidos y Limitaciones
+- [Problema 1]: Descripción y solución temporal
+- [Problema 2]: Descripción y prioridad
+- [Elementos de deuda técnica]
 
-## 🔍 Performance Considerations
-**Bundle Size**: [Current size, targets]  
-**Core Web Vitals**: [LCP, FID, CLS targets]  
-**Optimization**: [Code splitting, lazy loading, caching]
+## 🔍 Consideraciones de Performance
+**Tamaño del Bundle**: [Tamaño actual, objetivos]  
+**Core Web Vitals**: [Objetivos de LCP, FID, CLS]  
+**Optimización**: [Code splitting, lazy loading, caching]
 
-## 📖 Additional Resources
-- [Design mockups/Figma file]
-- [Project documentation]
-- [Team communication channels]
-- [Related repositories]
+## 📖 Recursos Adicionales
+- [Mockups de diseño/archivo Figma]
+- [Documentación del proyecto]
+- [Canales de comunicación del equipo]
+- [Repositorios relacionados]
 
-## 🤝 Team Context
-**Frontend Team**: [Team members, roles]  
-**Backend Team**: [Contact info, integration points]  
-**Design Team**: [Design system, review process]
+## 🤝 Contexto del Equipo
+**Equipo Frontend**: [Miembros del equipo, roles]  
+**Equipo Backend**: [Información de contacto, puntos de integración]  
+**Equipo de Diseño**: [Sistema de diseño, proceso de revisión]
 
 ---
-**Last Updated**: [Date]  
-**Maintained by**: [Team/Person responsible]
+**Última Actualización**: 08/08/2025  
+**Mantenido por**: [Equipo/Persona responsable]

@@ -207,6 +207,6 @@ jupyter lab  # Start development environment
 - [Industry best practices]
 
 ---
-**Last Updated**: [Date]  
+**Last Updated**: 08/08/2025  
 **Project Version**: [Version number]  
 **Maintained by**: [Data team, project lead]
