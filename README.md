@@ -1,80 +1,172 @@
-# Claude Code Configuration Repository
+# Claude Code - Guía de Memoria y Agentes
 
-Repositorio centralizado de configuraciones, agentes personalizados y memorias para Claude Code, diseñado para maximizar la productividad en proyectos de desarrollo de software.
+Guía completa para maximizar la productividad con Claude Code usando memoria inteligente y agentes especializados. Este repositorio incluye configuraciones, ejemplos prácticos y mejores prácticas.
 
 ## 🎯 Propósito
 
-Este repositorio contiene configuraciones base versionadas para agentes de Claude Code, memorias específicas por tipos de proyectos y configuraciones personalizadas que mejoran la experiencia de desarrollo en diferentes contextos.
+Esta guía te ayudará a dominar las funcionalidades avanzadas de Claude Code: sistema de memoria para contexto persistente y agentes especializados para tareas específicas. Aumenta tu productividad hasta 10x con configuraciones optimizadas.
 
 ## 📁 Estructura del Repositorio
 
 ```
 claude-config/
-├── agents/                     # Agentes especializados
+├── agents/                     # 🤖 Agentes especializados listos para usar
 │   ├── arquitecto-software/    # Diseño y revisión de arquitecturas
-│   ├── backend-java/          # Desarrollo backend Java enterprise
-│   ├── nextjs-expert/         # Desarrollo frontend con NextJS
-│   ├── general-purpose/       # Agente multipropósito para tareas generales
-│   └── custom/                # Agentes personalizados adicionales
-│       ├── devops-specialist/
-│       ├── mobile-developer/
-│       └── data-engineer/
-├── memories/                   # Memorias contextuales
-│   ├── project-types/         # Por tipo de proyecto
-│   │   ├── react-frontend/
-│   │   ├── nodejs-backend/
-│   │   ├── python-ml/
-│   │   └── fullstack-webapp/
-│   └── frameworks/           # Por framework específico
-│       ├── nextjs/
-│       ├── django/
-│       └── spring-boot/
-├── settings/                  # Configuraciones globales
-│   ├── global/               # Settings compartidos
-│   ├── project-specific/     # Por tipo de proyecto
-│   └── hooks/               # Scripts y automatizaciones
-├── templates/               # Templates reutilizables
-│   ├── CLAUDE.md.template
-│   ├── project-setup.md
-│   └── coding-standards/
-└── docs/                   # Documentación
-    ├── agent-guide.md
-    ├── memory-setup.md
-    └── usage-examples.md
+│   ├── backend-java/           # Desarrollo backend Java enterprise
+│   ├── nextjs-expert/          # Desarrollo frontend con NextJS
+│   ├── general-purpose/        # Agente multipropósito para tareas generales
+│   └── custom/                 # Agentes personalizados adicionales
+├── memories/                   # 🧠 Memorias contextuales por proyecto
+│   ├── project-types/          # Memorias por tipo de proyecto
+│   └── frameworks/             # Memorias específicas por framework
+├── templates/                  # 📋 Templates y ejemplos
+│   └── CLAUDE.md.examples/     # Ejemplos de archivos CLAUDE.md
+└── docs/                       # 📖 Guías y documentación
+    ├── memory-advanced-tips.md
+    └── agents-best-practices.md
 ```
 
-## 🤖 Agentes Disponibles
+## 🧠 Sistema de Memoria de Claude Code
 
-### **Agentes Core** (✅ Completados)
+La memoria de Claude Code es tu **ventaja competitiva**. Permite que Claude mantenga contexto sobre tu proyecto, estilo de código y preferencias entre sesiones.
 
-#### [general-purpose](./claude-config/agents/general-purpose/)
-- **Rol**: Desarrollador polivalente con experiencia amplia en múltiples tecnologías
-- **Usa cuando**: Análisis exploratorio, debugging, refactoring, investigación técnica
-- **Especializa en**: Adaptabilidad, coordinación con otros agentes, soluciones completas
-- **Stack**: JavaScript/TypeScript, Python, Java, Go, múltiples frameworks
+### **Tipos de Memoria**
 
-#### [arquitecto-software](./claude-config/agents/arquitecto-software/)
-- **Rol**: Arquitecto de Software Senior especializado en sistemas escalables
-- **Usa cuando**: Diseño de arquitectura, revisión de sistemas, patrones, escalabilidad
-- **Especializa en**: E-commerce, FinTech, HealthTech, IoT, SaaS, Gaming
-- **Integra con**: Todos los agentes de desarrollo
+Claude Code soporta **3 tipos** de memoria:
 
-#### [backend-java](./claude-config/agents/backend-java/)
-- **Rol**: Senior Backend Developer especializado en Java Enterprise
-- **Usa cuando**: APIs REST, microservicios, seguridad backend, integración de sistemas
-- **Stack**: Spring Boot, Quarkus, Jakarta EE, PostgreSQL, OAuth2
-- **Integra con**: arquitecto-software, nextjs-expert, data-specialists
+#### 1. **Memoria de Proyecto** (`./CLAUDE.md`) 🎯
+- **Qué es**: Instrucciones compartidas para todo el equipo
+- **Dónde**: En la raíz de tu proyecto
+- **Propósito**: Contexto del proyecto, convenciones, arquitectura
 
-#### [nextjs-expert](./claude-config/agents/nextjs-expert/)
-- **Rol**: Senior Frontend Developer especializado en NextJS
-- **Usa cuando**: SPAs, SSR/SSG, performance frontend, UI/UX implementation
-- **Stack**: NextJS 14+, React 18+, TypeScript, Tailwind CSS, Zustand
-- **Integra con**: arquitecto-software, backend-java
+#### 2. **Memoria de Usuario** (`~/.claude/CLAUDE.md`) 👤  
+- **Qué es**: Preferencias personales que aplican a todos tus proyectos
+- **Dónde**: En tu directorio home
+- **Propósito**: Estilo de código personal, herramientas favoritas, atajos
 
-### **Agentes Personalizados** (🚧 En desarrollo)
-- **devops-specialist**: CI/CD, containerización, cloud deployment
-- **mobile-developer**: React Native, Flutter, mobile-first development
-- **data-engineer**: ETL, analytics, data pipelines, ML integration
+#### 3. **Memoria Local** (`./CLAUDE.local.md`) 🚫
+- **Estado**: Obsoleta (no usar)
+- **Reemplazada por**: Las dos opciones anteriores
+
+### 🚀 **Tips Avanzados de Memoria**
+
+#### **1. Importación de Archivos** 📂
+Puedes importar archivos adicionales usando la sintaxis `@path/to/file`:
+
+```markdown
+# En tu CLAUDE.md
+@docs/api-conventions.md
+@docs/database-schema.md
+@team-guidelines/coding-standards.md
+```
+
+#### **2. Búsqueda Recursiva** 🔍
+Claude Code busca archivos CLAUDE.md **recursivamente** hacia arriba en el árbol de directorios. Esto significa:
+- Si estás en `/proyecto/frontend/src/`, buscará CLAUDE.md en cada nivel hasta encontrar uno
+- Útil para proyectos con múltiples módulos o microservicios
+
+#### **3. Adición Rápida de Memorias** ⚡
+Inicia cualquier entrada con `#` para agregar rápidamente memorias:
+```bash
+claude # "Usar siempre TypeScript strict mode"
+```
+
+#### **4. Comando /memory** 📝
+Edita directamente archivos de memoria:
+```bash
+/memory  # Edita CLAUDE.md del proyecto
+/memory --user  # Edita tu CLAUDE.md personal
+```
+
+### 📋 **Mejores Prácticas para Memoria**
+
+#### **✅ Sé Específico**
+```markdown
+❌ "Usar buenas prácticas"
+✅ "Usar ESLint config @company/react con reglas:
+   - no-unused-vars: error
+   - prefer-const: warn
+   - max-line-length: 100"
+```
+
+#### **✅ Usa Markdown Estructurado**
+```markdown
+## Arquitectura del Proyecto
+### Backend
+- Framework: NestJS con TypeORM
+- Base de datos: PostgreSQL 14+
+- Autenticación: JWT + Refresh tokens
+
+### Frontend  
+- Framework: Next.js 14 con App Router
+- Estado: Zustand para estado global
+- Estilos: Tailwind CSS + shadcn/ui
+```
+
+#### **✅ Revisa y Actualiza Periódicamente**
+- Revisa tu memoria mensualmente
+- Elimina información obsoleta
+- Actualiza versiones de dependencias
+- Añade nuevas convenciones del equipo
+
+## 🤖 Sistema de Sub-Agentes
+
+Los **sub-agentes** son tu equipo de especialistas virtuales. Cada uno tiene expertise específico y puede manejar tareas complejas de manera autónoma.
+
+### **¿Por Qué Usar Sub-Agentes?**
+
+- **🎯 Especialización**: Cada agente es experto en su dominio
+- **🧠 Contexto Separado**: No contamina la conversación principal
+- **⚡ Eficiencia**: Herramientas específicas para cada tarea
+- **🔒 Seguridad**: Acceso limitado a herramientas por agente
+
+### **Creación de Sub-Agentes**
+
+#### **Comando Básico**
+```bash
+/agents  # Lista agentes disponibles
+/agents create codigo-reviewer  # Crea nuevo agente
+```
+
+#### **Configuración de Agente**
+```markdown
+---
+name: codigo-reviewer
+description: Especialista en revisión de código y refactoring
+model: sonnet
+color: blue
+tools: ["Read", "Grep", "Edit"]
+---
+
+# System Prompt del Agente
+Eres un senior code reviewer especializado en:
+- Identificar code smells y antipatrones
+- Sugerir mejoras de performance
+- Verificar estándares de seguridad
+- Proponer refactoring cuando sea necesario
+```
+
+### **Agentes Incluidos en este Repositorio**
+
+#### **🎯 [general-purpose](./claude-config/agents/general-purpose/)**
+- **Rol**: Coordinador central y desarrollador polivalente
+- **Cuándo usar**: Análisis inicial, coordinación entre especialistas
+- **Fortalezas**: Adaptabilidad, debugging, investigación técnica
+
+#### **🏗️ [arquitecto-software](./claude-config/agents/arquitecto-software/)**  
+- **Rol**: Arquitecto Senior especializado en sistemas escalables
+- **Cuándo usar**: Diseño de arquitectura, revisión de patrones, escalabilidad
+- **Dominios**: E-commerce, FinTech, HealthTech, IoT, SaaS
+
+#### **☕ [backend-java](./claude-config/agents/backend-java/)**
+- **Rol**: Backend Developer Java Enterprise
+- **Cuándo usar**: APIs REST, microservicios, integración de sistemas
+- **Stack**: Spring Boot, Quarkus, Jakarta EE, PostgreSQL
+
+#### **⚛️ [nextjs-expert](./claude-config/agents/nextjs-expert/)**
+- **Rol**: Frontend Developer NextJS especializado
+- **Cuándo usar**: SPAs, SSR/SSG, optimización frontend
+- **Stack**: Next.js 14+, React 18+, TypeScript, Tailwind CSS
 
 ## 🧠 Sistema de Memorias
 
